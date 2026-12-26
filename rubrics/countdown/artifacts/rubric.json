@@ -1,0 +1,83 @@
+{
+  "name": "countdown_pointwise_r001",
+  "dimensions": [
+    {
+      "id": "D01",
+      "name": "Target Accuracy",
+      "definition": "How closely the submitted expression's evaluated value matches the requested target value.",
+      "criterion": "4 = evaluates exactly to the target; 3 = off by a small amount relative to target magnitude (e.g., within 1% or a single small arithmetic slip); 2 = off by a moderate amount but clearly derived from the target; 1 = evaluates to a value unrelated to the target; 0 = expression cannot be evaluated or is missing.",
+      "verification": "Parse the expression, evaluate it with standard operator precedence, compare the numeric result to the target; assign the highest band whose condition is met.",
+      "anchors": [
+        "Expression cannot be evaluated or is missing, so no numeric value can be compared to the target.",
+        "Expression evaluates to a value unrelated to the target, showing no meaningful progress toward it.",
+        "Expression evaluates to a value off by a moderate amount but clearly derived from the target, indicating partial correctness.",
+        "Expression evaluates to a value off by a small amount relative to target magnitude (e.g., within 1% or a single small arithmetic slip).",
+        "Expression evaluates exactly to the target value."
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "Number Multiset Fidelity",
+      "definition": "How faithfully the expression uses exactly the provided numbers with their required multiplicities and no extraneous numeric literals.",
+      "criterion": "4 = every provided number appears exactly as many times as specified and no other numeric operands appear; 3 = all provided numbers used but one duplicate or one omission; 2 = most provided numbers used but multiple omissions/duplicates or one extra small constant; 1 = only some provided numbers used or many extras; 0 = numbers ignored or expression absent.",
+      "verification": "Extract all numeric literals from the expression, compare the multiset to the provided list (respecting repetitions); assign the band matching the discrepancy count.",
+      "anchors": [
+        "Numbers are ignored or the expression is absent, so the provided multiset is not reflected at all.",
+        "Only some provided numbers are used, or many extraneous numeric literals appear.",
+        "Most provided numbers are used but with multiple omissions/duplicates, or one extra small constant is present.",
+        "All provided numbers are used but with one duplicate or one omission.",
+        "Every provided number appears exactly as many times as specified and no other numeric operands appear."
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Operator Legality",
+      "definition": "Whether the expression uses only permitted binary operators (+, -, *, /) and parentheses, with no forbidden functions, exponentiation, concatenation, or unary tricks.",
+      "criterion": "4 = only +, -, *, / and parentheses, all binary and well-formed; 3 = only allowed operators but one minor structural irregularity (e.g., redundant parentheses or a unary minus that is still legal); 2 = one disallowed operator or function used; 1 = multiple disallowed operators or non-arithmetic constructs; 0 = expression is not a valid arithmetic expression.",
+      "verification": "Tokenize the expression, check each operator against the allowed set and arity, and confirm parentheses are balanced; assign the band matching the violations found.",
+      "anchors": [
+        "Expression is not a valid arithmetic expression.",
+        "Multiple disallowed operators or non-arithmetic constructs are used.",
+        "One disallowed operator or function is used.",
+        "Only allowed operators are used but with one minor structural irregularity (e.g., redundant parentheses or a legal unary minus).",
+        "Only +, -, *, / and parentheses are used, all binary and well-formed."
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "Answer Format Compliance",
+      "definition": "Whether the response delivers exactly one arithmetic expression inside the required answer wrapper, with no equals sign, appended result, explanatory text, or LaTeX markup.",
+      "criterion": "4 = exactly one expression inside the required answer tags, no equals sign, no appended result, no LaTeX, no extra text; 3 = correct expression inside tags but with minor extra whitespace or a trailing period; 2 = expression present but with an equals sign, appended result, or stray text; 1 = expression present but outside the required tags or wrapped in LaTeX; 0 = no recognizable expression or multiple conflicting expressions.",
+      "verification": "Inspect the response for the required answer wrapper, count expressions inside it, and scan for forbidden tokens (=, \\frac, \\left, result text); assign the band matching the observed deviations.",
+      "anchors": [
+        "No recognizable expression is present, or multiple conflicting expressions are given.",
+        "Expression is present but outside the required tags or wrapped in LaTeX.",
+        "Expression is present but with an equals sign, appended result, or stray text.",
+        "Correct expression is inside the tags but with minor extra whitespace or a trailing period.",
+        "Exactly one expression is inside the required answer tags, with no equals sign, no appended result, no LaTeX, and no extra text."
+      ]
+    }
+  ],
+  "weights": {
+    "D01": 1.0,
+    "D02": 0.0,
+    "D03": 0.0,
+    "D04": 0.0
+  },
+  "instruction_hash": "2d4af7daf28a53bd3e60e0c0b396a2e138f822e3fd3d06ceb9f17acb9b99c789",
+  "budget": 1800,
+  "api": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "deepseek-v4-1-flash-1017",
+    "max_tokens": 32768,
+    "attempts": 7,
+    "concurrency": 16,
+    "timeout": 85,
+    "extra_body": {
+      "reasoning_effort": "none",
+      "metadata": {
+        "call_source": "vibe_code"
+      }
+    }
+  }
+}

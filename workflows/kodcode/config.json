@@ -1,0 +1,17 @@
+{
+  "api": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "deepseek-v4-1-flash-1017",
+    "max_tokens": 32768,
+    "attempts": 7,
+    "concurrency": 16,
+    "timeout": 85,
+    "extra_body": {
+      "reasoning_effort": "none",
+      "metadata": {
+        "call_source": "vibe_code"
+      }
+    }
+  },
+  "task_contract": "Write the complete Python 3 solution in one python code fence. Inside the code, add short comments that explain the approach and the important edge cases. Use the specified function signature or standard input/output as requested. Output only the code fence."
+}

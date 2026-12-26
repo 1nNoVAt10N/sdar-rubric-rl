@@ -1,0 +1,98 @@
+{
+  "name": "kodcode_easy_pointwise_r001",
+  "dimensions": [
+    {
+      "id": "D01",
+      "name": "Core Algorithmic Correctness",
+      "definition": "Whether the implemented logic actually solves the stated problem for typical, well-formed inputs, producing the expected outputs.",
+      "criterion": "4 = correct on all standard cases implied by the task; 3 = correct on common cases with a minor logical slip; 2 = partially correct (works for some inputs, fails others); 1 = mostly wrong but shows relevant intent; 0 = does not implement the required computation.",
+      "verification": "Mentally trace the code on 2-3 representative inputs from the task description and check whether outputs match the expected results.",
+      "anchors": [
+        "Does not implement the required computation at all.",
+        "Mostly wrong, but the code shows relevant intent toward the required computation.",
+        "Partially correct: works for some inputs but fails on others.",
+        "Correct on common cases with a minor logical slip.",
+        "Correct on all standard cases implied by the task."
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "Edge-Case and Boundary Robustness",
+      "definition": "Whether the solution handles degenerate and boundary inputs (empty collections, single elements, out-of-range or negative indices, zero/negative values, touching intervals, missing values) without crashing or returning wrong results.",
+      "criterion": "4 = explicitly and correctly handles the salient edge cases for this task; 3 = handles most edge cases with one gap; 2 = handles some but crashes or misbehaves on at least one important boundary; 1 = ignores edge cases and would likely error; 0 = no evidence of boundary awareness and obvious failure.",
+      "verification": "Identify the natural edge cases for the task (empty input, single element, extremes) and check whether the code guards them explicitly or would raise/misbehave.",
+      "anchors": [
+        "No evidence of boundary awareness and obvious failure on degenerate inputs.",
+        "Ignores edge cases and would likely error on boundary inputs.",
+        "Handles some edge cases but crashes or misbehaves on at least one important boundary.",
+        "Handles most edge cases with one gap.",
+        "Explicitly and correctly handles the salient edge cases for this task."
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Contract and Output-Format Adherence",
+      "definition": "Whether the submission matches the required interface and output shape: correct function signature, required return type/format, mandated technique, and absence of unrequested demo/print code or prose outside the code fence.",
+      "criterion": "4 = fully matches signature, output format, required technique, and contains only the requested code; 3 = matches contract with one minor deviation (e.g., extra harmless print); 2 = output shape or technique deviates in a way that matters; 1 = significant contract violation (wrong signature, wrong return type, prose outside fence); 0 = does not deliver the requested artifact.",
+      "verification": "Compare the submission against the task's stated signature, return format, required method, and output constraints; note any extra top-level code or missing fence.",
+      "anchors": [
+        "Does not deliver the requested artifact.",
+        "Significant contract violation such as wrong signature, wrong return type, or prose outside the fence.",
+        "Output shape or technique deviates in a way that matters.",
+        "Matches the contract with one minor deviation such as an extra harmless print.",
+        "Fully matches signature, output format, required technique, and contains only the requested code."
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "Code Clarity and Documentation",
+      "definition": "Whether the code is readable and, where the task requests it, includes accurate docstrings/comments explaining the approach and edge cases without misleading or corrupted text.",
+      "criterion": "4 = clear structure plus accurate, helpful docstring/comments; 3 = readable with adequate comments; 2 = readable but sparse or slightly inaccurate comments; 1 = hard to follow or comments contradict the code; 0 = unreadable or corrupted text.",
+      "verification": "Read the code for naming, structure, and comments; check that any comments/docstrings accurately describe the actual behavior.",
+      "anchors": [
+        "Unreadable or corrupted text.",
+        "Hard to follow, or comments contradict the code.",
+        "Readable but sparse or slightly inaccurate comments.",
+        "Readable with adequate comments.",
+        "Clear structure plus accurate, helpful docstring/comments."
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "Algorithmic Soundness and Efficiency",
+      "definition": "Whether the chosen approach is appropriate and efficient for the problem (e.g., linear vs quadratic, in-place vs extra allocation, correct data structure), rather than brute-force or structurally flawed.",
+      "criterion": "4 = optimal or near-optimal approach with correct data structures; 3 = sound approach with minor inefficiency; 2 = correct but notably inefficient or awkward; 1 = inefficient and fragile; 0 = structurally unsound approach.",
+      "verification": "Assess the algorithm's time/space complexity and data-structure choices relative to what the task implies; flag avoidable quadratic scans or unnecessary allocations.",
+      "anchors": [
+        "Structurally unsound approach.",
+        "Inefficient and fragile approach.",
+        "Correct but notably inefficient or awkward approach.",
+        "Sound approach with minor inefficiency.",
+        "Optimal or near-optimal approach with correct data structures."
+      ]
+    }
+  ],
+  "weights": {
+    "D01": 0.274793388429752,
+    "D02": 0.25,
+    "D03": 0.14462809917355376,
+    "D04": 0.14462809917355376,
+    "D05": 0.18595041322314051
+  },
+  "instruction_hash": "618be057675feeedc6fd58cc3c98ecbffb620700ec1f2eeee7af0df634947571",
+  "budget": 1800,
+  "api": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "deepseek-v4-1-flash-1017",
+    "max_tokens": 32768,
+    "attempts": 7,
+    "concurrency": 16,
+    "timeout": 85,
+    "extra_body": {
+      "reasoning_effort": "none",
+      "metadata": {
+        "call_source": "vibe_code"
+      }
+    }
+  }
+}

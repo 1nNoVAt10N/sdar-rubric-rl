@@ -1,0 +1,261 @@
+{
+  "protocol": "4bd8ec507f51cd8ad2d469dd4a26235d594a8b572b8236440823dfba9d08e6c7",
+  "accepted": [
+    "r001"
+  ],
+  "selected": "r001",
+  "trajectory": [
+    {
+      "tag": "r001",
+      "dimension_count": 4,
+      "accepted": true,
+      "metrics": {
+        "m100": {
+          "R": 0.9975,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 199,
+          "ties": 1,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 0.9975,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 199,
+          "ties": 1,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 316,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 0.9975,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 199,
+          "ties": 1,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      }
+    },
+    {
+      "tag": "r002",
+      "parent": "r001",
+      "dimension_count": 4,
+      "metrics": {
+        "m100": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 316,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      },
+      "gain": 0.0024999999999999467,
+      "checks": {
+        "gain": false,
+        "wins": true,
+        "pairs": true,
+        "coverage": true,
+        "strict": true
+      },
+      "accepted": false
+    },
+    {
+      "tag": "r003",
+      "parent": "r001",
+      "dimension_count": 4,
+      "metrics": {
+        "m100": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 316,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      },
+      "gain": 0.0024999999999999467,
+      "checks": {
+        "gain": false,
+        "wins": true,
+        "pairs": true,
+        "coverage": true,
+        "strict": true
+      },
+      "accepted": false
+    },
+    {
+      "tag": "r004",
+      "parent": "r001",
+      "dimension_count": 4,
+      "metrics": {
+        "m100": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 316,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 1.0,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 315,
+          "valid": 200,
+          "wins": 200,
+          "ties": 0,
+          "reversals": 0,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      },
+      "gain": 0.0024999999999999467,
+      "checks": {
+        "gain": false,
+        "wins": true,
+        "pairs": true,
+        "coverage": true,
+        "strict": true
+      },
+      "accepted": false
+    }
+  ],
+  "stop": "patience",
+  "versions": {
+    "r001": "546fe252e9b2b0f0ed6c6d00848e53344d96b7b0a3ee00b444e0e74a29bc52f0"
+  },
+  "package": "546fe252e9b2b0f0ed6c6d00848e53344d96b7b0a3ee00b444e0e74a29bc52f0"
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "version": "kodcode_easy_pointwise_r001",
+    "rubric_sha256": "dcd653beadd8dcdccb570f2cecb7cef8eaf7d3bfd260825059f7cbc648e00101",
+    "score": 0.756198347107438,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 4,
+      "D02": 2,
+      "D03": 4,
+      "D04": 2,
+      "D05": 3
+    },
+    "audit": "The submission defines sum_of_divisors(n) and loops i from 1 to n-1, adding i when n % i == 0, which correctly computes the sum of proper divisors for positive integers (e.g., n=6 gives 1+2+3=6; n=1 gives 0). However, it does not handle n <= 0: for n=0 the loop range(1,0) is empty and returns 0, and for negative n the loop is empty and returns 0, which is not a meaningful divisor sum. Comments are present but sparse and do not mention edge cases as the task requested. The code is inside a single python fence with no extra prose or demo code.",
+    "evidence": {
+      "D01": [
+        4,
+        "@q0007",
+        "Loop over 1..n-1 with n % i == 0 correctly sums proper divisors for positive n, e.g., 6 -> 6, 12 -> 16."
+      ],
+      "D02": [
+        2,
+        "@q0007",
+        "No guard for n <= 0; range(1, n) is empty for 0 and negatives, silently returning 0 rather than handling the boundary."
+      ],
+      "D03": [
+        4,
+        "@q0002",
+        "Defines the exact required signature sum_of_divisors(n), returns an int, and the whole solution is a single python code fence with no extra prose."
+      ],
+      "D04": [
+        2,
+        "@q0003",
+        "Comments explain the loop and accumulation but are sparse and do not document the important edge cases the task asked for."
+      ],
+      "D05": [
+        3,
+        "@q0007",
+        "Sound O(n) trial-division approach with a single accumulator; correct but not the near-optimal O(sqrt n) divisor-pair method."
+      ]
+    },
+    "segments": {
+      "@q0001": "```python\n",
+      "@q0002": "def sum_of_divisors(n):\n",
+      "@q0003": "    # Initialize the sum to 0\n",
+      "@q0004": "    divisor = 0\n",
+      "@q0005": "\n",
+      "@q0006": "    # Iterate from 1 to n-1\n",
+      "@q0007": "    for i in range(1, n):\n",
+      "@q0008": "        # If n is divisible by i, add i to the sum\n",
+      "@q0009": "        if n % i == 0:\n",
+      "@q0010": "            divisor += i\n",
+      "@q0011": "\n",
+      "@q0012": "    # Return the sum of divisors\n",
+      "@q0013": "    return divisor\n",
+      "@q0014": "```"
+    }
+  },
+  {
+    "version": "kodcode_easy_pointwise_r001",
+    "rubric_sha256": "dcd653beadd8dcdccb570f2cecb7cef8eaf7d3bfd260825059f7cbc648e00101",
+    "score": 0.36880165289256206,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 1,
+      "D02": 1,
+      "D03": 2,
+      "D04": 2,
+      "D05": 2
+    },
+    "audit": "Line @q0009 contains `sum trưởng_divisors += i`, which is a syntax error (invalid identifier with a space and stray token), so the function cannot run. The loop `for i in range(1, n)` correctly targets proper divisors and `sum_divisors` is initialized and returned, but the accumulation line is corrupted. No guard for n <= 1 (e.g., n=1 returns 0 correctly by loop non-execution, but n=0 or negative yields 0 rather than an error/defined behavior). Comments exist but are sparse and do not mention edge cases.",
+    "evidence": {
+      "D01": [
+        1,
+        "@q0009",
+        "Accumulation line is syntactically invalid (`sum trưởng_divisors += i`), so the required sum is never computed; intent toward proper-divisor summation is visible."
+      ],
+      "D02": [
+        1,
+        "@q0006",
+        "No explicit handling of n<=1 or non-positive inputs; loop range(1,n) silently returns 0 for n<=1 and no boundary comments."
+      ],
+      "D03": [
+        2,
+        "@q0009",
+        "Signature and code fence match, but the body contains a corrupted statement that breaks the required working function."
+      ],
+      "D04": [
+        2,
+        "@q0003",
+        "Readable structure with brief comments, but comments are sparse and do not explain edge cases; corrupted identifier reduces clarity."
+      ],
+      "D05": [
+        2,
+        "@q0006",
+        "O(n) trial-division approach is acceptable but not optimal (sqrt(n) possible); implementation is broken by the invalid line."
+      ]
+    },
+    "segments": {
+      "@q0001": "```python\n",
+      "@q0002": "def sum_of_divisors(n):\n",
+      "@q0003": "    # Initialize the sum of divisors\n",
+      "@q0004": "    sum_divisors = 0\n",
+      "@q0005": "    # Iterate from 1 to n-1\n",
+      "@q0006": "    for i in range(1, n):\n",
+      "@q0007": "        # If i is a divisor of n, add it to the sum\n",
+      "@q0008": "        if n % i == 0:\n",
+      "@q0009": "            sum trưởng_divisors += i\n",
+      "@q0010": "    # Return the sum of divisors\n",
+      "@q0011": "    return sum_divisors\n",
+      "@q0012": "```"
+    }
+  },
+  {
+    "version": "kodcode_easy_pointwise_r001",
+    "rubric_sha256": "dcd653beadd8dcdccb570f2cecb7cef8eaf7d3bfd260825059f7cbc648e00101",
+    "score": 0.693698347107438,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 4,
+      "D02": 1,
+      "D03": 4,
+      "D04": 2,
+      "D05": 3
+    },
+    "audit": "The submission defines sum_of_divisors(n) and loops i from 1 to n-1, adding i when n % i == 0, which correctly sums proper divisors for positive n. However, n=0 causes ZeroDivisionError at line @q0009 (n % i with i=1), and negative n returns 0 without any guard; no edge cases are handled or documented. The code is inside a single python fence with only the function, matching the signature, but comments are generic and do not mention edge cases as requested.",
+    "evidence": {
+      "D01": [
+        4,
+        "@q0009",
+        "For positive n, the loop over 1..n-1 with n % i == 0 correctly sums all proper divisors, e.g. n=6 gives 1+2+3=6."
+      ],
+      "D02": [
+        1,
+        "@q0009",
+        "No guards: n=0 raises ZeroDivisionError on n % i, and negative n silently returns 0; edge cases are ignored."
+      ],
+      "D03": [
+        4,
+        "@q0002",
+        "Single python fence containing only def sum_of_divisors(n) with the required signature and return value; no extra top-level code."
+      ],
+      "D04": [
+        2,
+        "@q0003",
+        "Comments are present but generic and do not explain edge cases as the task requested; structure is readable."
+      ],
+      "D05": [
+        3,
+        "@q0007",
+        "Simple O(n) trial-division loop is sound for the task; a sqrt(n) paired-divisor approach would be more efficient but this is acceptable."
+      ]
+    },
+    "segments": {
+      "@q0001": "```python\n",
+      "@q0002": "def sum_of_divisors(n):\n",
+      "@q0003": "    # Initialize the sum to 0\n",
+      "@q0004": "    divisor_sum = 0\n",
+      "@q0005": "    \n",
+      "@q0006": "    # Iterate over all numbers from 1 to n-1\n",
+      "@q0007": "    for i in range(1, n):\n",
+      "@q0008": "        # If i is a divisor of n, add it to the sum\n",
+      "@q0009": "        if n % i == 0:\n",
+      "@q0010": "            divisor_sum += i\n",
+      "@q0011": "    \n",
+      "@q0012": "    # Return the sum of divisors\n",
+      "@q0013": "    return divisor_sum\n",
+      "@q0014": "```\n"
+    }
+  }
+]

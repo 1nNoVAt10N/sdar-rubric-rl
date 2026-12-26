@@ -1,0 +1,17 @@
+{
+  "api": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "deepseek-v4-1-flash-1017",
+    "max_tokens": 32768,
+    "attempts": 4,
+    "concurrency": 8,
+    "timeout": 420,
+    "extra_body": {
+      "reasoning_effort": "none",
+      "metadata": {
+        "call_source": "vibe_code"
+      }
+    }
+  },
+  "task_contract": "Give a concise solution. End with the final numerical answer in \\boxed{}."
+}

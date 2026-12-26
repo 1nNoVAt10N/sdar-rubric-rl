@@ -1,0 +1,6 @@
+{
+  "data/train.parquet": "d6d7be2eb617cb1ae81e4ac1e7bfdfae5687119228f7928424881b6710f6cfb8",
+  "data/test.parquet": "82df2768926d3d19232b6f2fc4d8d6a70022167323292181193eb5ab774facf5",
+  "inputs/data.json": "4ca4f5d7e38f1b5a9c78b387a70585df07da9999298000e91d1364614bd78eca",
+  "inputs/train_gold.json": "e1af1f8f1b6074d37a3345db1af9311665560dff0f5f9f1ef19fd99cc677c8b5"
+}

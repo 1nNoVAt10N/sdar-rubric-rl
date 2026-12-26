@@ -1,0 +1,18 @@
+[
+  {
+    "request": "If $5x-7=28$, find $x$.",
+    "response_text": "$5x=28+7=35$, so $x=35/5=7$. $\\boxed{7}$"
+  },
+  {
+    "request": "If $5x-7=28$, find $x$.",
+    "response_text": "Cancel the constant to get $x=28/5+7=6$. $\\boxed{6}$"
+  },
+  {
+    "request": "If $5x-7=28$, find $x$.",
+    "response_text": "$5x=28-7=21$, so $x=21/3=7$. $\\boxed{7}$"
+  },
+  {
+    "request": "If $5x-7=28$, find $x$.",
+    "response_text": "$5x=28+7=35$, so $x=35/5=6$. $\\boxed{6}$"
+  }
+]

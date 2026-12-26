@@ -1,0 +1,261 @@
+{
+  "protocol": "01a3997e6d970b07cc3179f2e6ae73e7afa9543599bc617b5ed4296561cf5d90",
+  "accepted": [
+    "r001"
+  ],
+  "selected": "r001",
+  "trajectory": [
+    {
+      "tag": "r001",
+      "dimension_count": 5,
+      "accepted": true,
+      "metrics": {
+        "m100": {
+          "R": 0.945,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 188,
+          "ties": 2,
+          "reversals": 10,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 0.945,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 188,
+          "ties": 2,
+          "reversals": 10,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 0.875,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 350,
+          "valid": 200,
+          "wins": 171,
+          "ties": 8,
+          "reversals": 21,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 0.9375,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 186,
+          "ties": 3,
+          "reversals": 11,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      }
+    },
+    {
+      "tag": "r002",
+      "parent": "r001",
+      "dimension_count": 5,
+      "metrics": {
+        "m100": {
+          "R": 0.945,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 187,
+          "ties": 4,
+          "reversals": 9,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 0.945,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 187,
+          "ties": 4,
+          "reversals": 9,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 0.8825,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 350,
+          "valid": 200,
+          "wins": 173,
+          "ties": 7,
+          "reversals": 20,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 0.9275,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 182,
+          "ties": 7,
+          "reversals": 11,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      },
+      "gain": 0.0,
+      "checks": {
+        "gain": false,
+        "wins": false,
+        "pairs": true,
+        "coverage": true,
+        "strict": true
+      },
+      "accepted": false
+    },
+    {
+      "tag": "r003",
+      "parent": "r001",
+      "dimension_count": 5,
+      "metrics": {
+        "m100": {
+          "R": 0.93,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 185,
+          "ties": 2,
+          "reversals": 13,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 0.93,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 185,
+          "ties": 2,
+          "reversals": 13,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 0.8875,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 350,
+          "valid": 200,
+          "wins": 174,
+          "ties": 7,
+          "reversals": 19,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 0.93,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 182,
+          "ties": 8,
+          "reversals": 10,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      },
+      "gain": -0.014999999999999902,
+      "checks": {
+        "gain": false,
+        "wins": false,
+        "pairs": true,
+        "coverage": true,
+        "strict": false
+      },
+      "accepted": false
+    },
+    {
+      "tag": "r004",
+      "parent": "r001",
+      "dimension_count": 5,
+      "metrics": {
+        "m100": {
+          "R": 0.92,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 183,
+          "ties": 2,
+          "reversals": 15,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "feedback": {
+          "R": 0.92,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 183,
+          "ties": 2,
+          "reversals": 15,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "cal": {
+          "R": 0.8375,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 350,
+          "valid": 200,
+          "wins": 164,
+          "ties": 7,
+          "reversals": 29,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        },
+        "equal": {
+          "R": 0.9175,
+          "questions": 100,
+          "pairs": 200,
+          "answers": 334,
+          "valid": 200,
+          "wins": 181,
+          "ties": 5,
+          "reversals": 14,
+          "coverage": 1.0,
+          "pair_coverage": 1.0
+        }
+      },
+      "gain": -0.02499999999999991,
+      "checks": {
+        "gain": false,
+        "wins": false,
+        "pairs": true,
+        "coverage": true,
+        "strict": false
+      },
+      "accepted": false
+    }
+  ],
+  "stop": "patience",
+  "versions": {
+    "r001": "dcd653beadd8dcdccb570f2cecb7cef8eaf7d3bfd260825059f7cbc648e00101"
+  },
+  "package": "dcd653beadd8dcdccb570f2cecb7cef8eaf7d3bfd260825059f7cbc648e00101"
+}

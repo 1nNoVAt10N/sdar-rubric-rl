@@ -1,0 +1,116 @@
+[
+  {
+    "version": "countdown_pointwise_r001",
+    "rubric_sha256": "546fe252e9b2b0f0ed6c6d00848e53344d96b7b0a3ee00b444e0e74a29bc52f0",
+    "score": 1.0,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 4,
+      "D02": 4,
+      "D03": 4,
+      "D04": 4
+    },
+    "audit": "Submitted expression is 59-68+50. Evaluating left to right: 59-68 = -9; -9+50 = 41, which equals the target 41. Numeric literals are exactly 59, 68, 50, matching the provided multiset once each with no extras. Operators are only binary + and -, with no parentheses needed; expression is well-formed. The expression is the sole content inside <answer>...</answer>, with no equals sign, appended result, LaTeX, or extra text.",
+    "evidence": {
+      "D01": [
+        4,
+        "@q0001",
+        "59-68+50 evaluates to 41, exactly the target."
+      ],
+      "D02": [
+        4,
+        "@q0001",
+        "Uses 59, 68, and 50 exactly once each, with no other numeric literals."
+      ],
+      "D03": [
+        4,
+        "@q0001",
+        "Only binary + and - are used; expression is well-formed."
+      ],
+      "D04": [
+        4,
+        "@q0001",
+        "Exactly one expression inside <answer> tags, with no equals sign, result, LaTeX, or extra text."
+      ]
+    },
+    "segments": {
+      "@q0001": "<answer>59-68+50</answer>"
+    }
+  },
+  {
+    "version": "countdown_pointwise_r001",
+    "rubric_sha256": "546fe252e9b2b0f0ed6c6d00848e53344d96b7b0a3ee00b444e0e74a29bc52f0",
+    "score": 0.25,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 1,
+      "D02": 4,
+      "D03": 4,
+      "D04": 4
+    },
+    "audit": "Submitted <answer>50-59+68</answer> uses 50, 59, 68 exactly once each with only binary + and -, no equals sign or extra text. Evaluating left-to-right: 50-59 = -9; -9+68 = 59, not the target 41 (off by 18, about 44% of target).",
+    "evidence": {
+      "D01": [
+        1,
+        "@q0001",
+        "50-59+68 evaluates to 59, unrelated to target 41 (off by 18)."
+      ],
+      "D02": [
+        4,
+        "@q0001",
+        "Uses 50, 59, 68 exactly once each; no extraneous numeric literals."
+      ],
+      "D03": [
+        4,
+        "@q0001",
+        "Only binary + and - with no parentheses needed; well-formed."
+      ],
+      "D04": [
+        4,
+        "@q0001",
+        "Exactly one expression inside <answer> tags, no equals sign, result, LaTeX, or extra text."
+      ]
+    },
+    "segments": {
+      "@q0001": "<answer>50-59+68</answer>"
+    }
+  },
+  {
+    "version": "countdown_pointwise_r001",
+    "rubric_sha256": "546fe252e9b2b0f0ed6c6d00848e53344d96b7b0a3ee00b444e0e74a29bc52f0",
+    "score": 0.25,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 1,
+      "D02": 4,
+      "D03": 4,
+      "D04": 4
+    },
+    "audit": "Submitted <answer>59-68-50</answer> uses all three numbers once with only binary subtraction. Evaluating left-to-right: 59-68 = -9, then -9-50 = -59, not the target 41. Format is a single expression inside the required tags with no equals sign, appended result, LaTeX, or extra text.",
+    "evidence": {
+      "D01": [
+        1,
+        "@q0001",
+        "59-68-50 evaluates to -59, unrelated to target 41."
+      ],
+      "D02": [
+        4,
+        "@q0001",
+        "Uses 59, 68, and 50 exactly once each with no extra numeric literals."
+      ],
+      "D03": [
+        4,
+        "@q0001",
+        "Only binary subtraction operators; expression is well-formed."
+      ],
+      "D04": [
+        4,
+        "@q0001",
+        "Exactly one expression inside <answer> tags, no equals sign, result, LaTeX, or extra text."
+      ]
+    },
+    "segments": {
+      "@q0001": "<answer>59-68-50</answer>"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "role": "pointwise",
+  "input_sha256": "ee37980c54790bd8f8404ede00c68038bcbce19f6512c0872324ff013689507e",
+  "actual_request_sha256": "ee37980c54790bd8f8404ede00c68038bcbce19f6512c0872324ff013689507e",
+  "result_sha256": "1cdfb6039133c9233a4466af23ec2bf7f2ec9da6e727f3ae0824440ae7430415",
+  "result": {
+    "audit": "Submitted expression is 59-68+50. Evaluating left to right: 59-68 = -9; -9+50 = 41, which equals the target 41. Numeric literals are exactly 59, 68, 50, matching the provided multiset once each with no extras. Operators are only binary + and -, with no parentheses needed; expression is well-formed. The expression is the sole content inside <answer>...</answer>, with no equals sign, appended result, LaTeX, or extra text.",
+    "ratings": {
+      "D01": [
+        4,
+        "@q0001",
+        "59-68+50 evaluates to 41, exactly the target."
+      ],
+      "D02": [
+        4,
+        "@q0001",
+        "Uses 59, 68, and 50 exactly once each, with no other numeric literals."
+      ],
+      "D03": [
+        4,
+        "@q0001",
+        "Only binary + and - are used; expression is well-formed."
+      ],
+      "D04": [
+        4,
+        "@q0001",
+        "Exactly one expression inside <answer> tags, with no equals sign, result, LaTeX, or extra text."
+      ]
+    }
+  },
+  "model": "deepseek-v4-1-flash-1017",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 1480,
+    "completion_tokens": 235
+  }
+}

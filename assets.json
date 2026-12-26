@@ -1,0 +1,168 @@
+{
+  "repo": "1nNoVAt10N/sdar-rubric-rl",
+  "tag": "v0.1.0",
+  "packages": {
+    "rubrics": {
+      "description": "三套独立评分器、终选版和 15 个候选版本",
+      "file": "rubrics.zip",
+      "bytes": 127124,
+      "sha256": "38666e603a1c4b8b94bd3bba7a4fa3d906f02eb7ffb7bd2275e742aa3c902f85",
+      "files": 72,
+      "unpacked": 351202,
+      "tree_sha256": "5a1f2ae9b1ab565337251cc97f0efe083eac62f67677d8129f61c8dbc9a86205"
+    },
+    "cnk12-samples": {
+      "description": "CN K12 数学的发现、校准、监测和留出集",
+      "file": "cnk12-samples.zip",
+      "bytes": 723329,
+      "sha256": "a6deb668094c64f02e0d86c6bf147976c8abcf3d93d77cdd43395e086ac04493",
+      "files": 24,
+      "unpacked": 3681935,
+      "tree_sha256": "253f42a927fa2384472f7d198bf46a614fff2d5994140d45fd5b2fc929420556"
+    },
+    "cnk12-replay": {
+      "description": "CN K12 七版历史回执与预期结果",
+      "file": "cnk12-replay.zip",
+      "bytes": 5528603,
+      "sha256": "5c48ed5c2c3ca9af256500814c5b9b6fa0c1aacceac53b9cb15b1cd141889cf0",
+      "files": 5077,
+      "unpacked": 10383679,
+      "tree_sha256": "61b394528191a36d251d7f45f6d05b641b9be248494b858ee7dc817b5cea8384"
+    },
+    "countdown-samples": {
+      "description": "Countdown 的工作流输入、偏好对和验解记录",
+      "file": "countdown-samples.zip",
+      "bytes": 613734,
+      "sha256": "1b21453fbfa7a44333d1cd770754eea5bc905650814c591f193eeea4c0231331",
+      "files": 24,
+      "unpacked": 6222708,
+      "tree_sha256": "76e415b71fc815bd68168aaa0e56c6eb42aa3093e976367c9681b44854382332"
+    },
+    "countdown-replay": {
+      "description": "Countdown 四版历史回执与预期结果",
+      "file": "countdown-replay.zip",
+      "bytes": 2963304,
+      "sha256": "475dae5f8a44df9f19e12b0062b8ac5bd815c70f904a8f8a803616198742cdcc",
+      "files": 3562,
+      "unpacked": 4991761,
+      "tree_sha256": "bae5819e6a9871dcf00fd203e4e0c19c17617dc791e6ac3eee56de3c94a50fd4"
+    },
+    "kodcode-samples": {
+      "description": "KodCode Easy 复核后的工作流输入和留出集",
+      "file": "kodcode-samples.zip",
+      "bytes": 1167066,
+      "sha256": "4addc1d79b939dc97efe763160aa0ebff96d79811056b1b373d6a38f0197ebd3",
+      "files": 15,
+      "unpacked": 6556212,
+      "tree_sha256": "29e537670fd11a5154e5172ab13a2e2b5231f07989f3b613f8faa0500f67715c"
+    },
+    "kodcode-replay": {
+      "description": "KodCode 复核轮四版历史回执与预期结果",
+      "file": "kodcode-replay.zip",
+      "bytes": 4487504,
+      "sha256": "5be49b4d0bdeb2925b273e99f48ceca8980e35206a70dadf065b1ded35558b32",
+      "files": 3898,
+      "unpacked": 8292002,
+      "tree_sha256": "c38276909a03c628353b188b3d6f64ee7447ba6f072f864efc8504a7c2c64df7"
+    },
+    "training-samples": {
+      "description": "五套训练首批的 480 份回答与 285 条唯一评分回执",
+      "file": "training-samples.zip",
+      "bytes": 436143,
+      "sha256": "dc943289d1889b8712635a20e6ed33bd7ff04cbc190f06cf890082d00ee5082a",
+      "files": 294,
+      "unpacked": 1135116,
+      "tree_sha256": "1babebd9071b12663663877e23c6cfd069ef305ef7da3fdfe087b81d144c4128"
+    },
+    "train-gsm8k": {
+      "description": "GSM8K 的训练与测试 Parquet、训练标签及摘要",
+      "file": "train-gsm8k.zip",
+      "bytes": 1523232,
+      "sha256": "09a62234e1fb730751e8e28bd785e5b90e2721f29fc2b21d2e844e345272f83a",
+      "files": 7,
+      "unpacked": 2423915,
+      "tree_sha256": "20cfaea1523157e8ed3c9404d1ec4563eb749e11ed1f1553fcad09b190f03ad5"
+    },
+    "train-math": {
+      "description": "MATH 训练、MATH-500 测试 Parquet、训练标签及摘要",
+      "file": "train-math.zip",
+      "bytes": 1089971,
+      "sha256": "bc33364a3cbe7f0f7a28bcac16d063dfa140fda06c5cf468147f2715208b3a7a",
+      "files": 7,
+      "unpacked": 2064068,
+      "tree_sha256": "5d45909635e33a341cb243861be3f5fbe4b13a5cb4ad14562b570a4b363612a7"
+    },
+    "model-support": {
+      "description": "b32 的分词器、对话模板、权重索引，不含权重",
+      "file": "model-support.zip",
+      "bytes": 3755030,
+      "sha256": "4435cbd19f15bc1d622a5bd55a77a06d4c49cb4d223f093330286f0f159a44be",
+      "files": 12,
+      "unpacked": 11546296,
+      "tree_sha256": "58f2bd7865c940c0343d76b4c061f4c80243cbe14b48e4c1ec3d4b9c913d277d"
+    },
+    "analysis": {
+      "description": "历史实验汇总、提示词、配置和离线复算脚本",
+      "file": "analysis.zip",
+      "bytes": 464578,
+      "sha256": "f13695709ea602ef33bbe994d69b48ef992e6f94db370ae6ade241cced3645f1",
+      "files": 31,
+      "unpacked": 3469952,
+      "tree_sha256": "68b8dc48dbe610db30b7c940e0e771be948ac844725ba34657e24f049313d851"
+    },
+    "gsm8k-eval": {
+      "description": "GSM8K 27 组评测的 35,613 份回答及判分",
+      "file": "gsm8k-eval.zip",
+      "bytes": 8858171,
+      "sha256": "4bdd3869ef085dc9efe56149aebbc6c89b48dbd65693ba586c0956f8b70cc32c",
+      "files": 33,
+      "unpacked": 41432611,
+      "tree_sha256": "38be1d7356273a37e443d509855a794332c2dd6716bc9f67381e2d60c111eb07"
+    },
+    "math500-eval": {
+      "description": "MATH-500 27 组评测的 13,500 份回答及判分",
+      "file": "math500-eval.zip",
+      "bytes": 3953524,
+      "sha256": "fe1da21accf67c2b306bcb21ce35ecaedaf2110e3ed16e3f194c110b0e85a9a5",
+      "files": 33,
+      "unpacked": 17283433,
+      "tree_sha256": "1555c9fcc4d91e52a6d7fb71e75fd101ddd4be41d3defb20dfe677325cf4c362"
+    },
+    "countdown-rollouts": {
+      "description": "Countdown 直答和带推理的 24,454 份采样",
+      "file": "countdown-rollouts.zip",
+      "bytes": 2290685,
+      "sha256": "dbf9656d1356ea33c7d21cdcc36ac56292cfa9ea85d81a874a4eb176dbcecef3",
+      "files": 7,
+      "unpacked": 35171425,
+      "tree_sha256": "c1782dfb8479f18339b243204d62a4551ad359c492523301cbcd9caed38c5eb7"
+    },
+    "sudoku-rollouts": {
+      "description": "4×4 数独直答和带推理的 26,048 份采样",
+      "file": "sudoku-rollouts.zip",
+      "bytes": 2822663,
+      "sha256": "cfd2eedb2e81daedee66befdd19495294b165e7db8d20a842ec2e5fd74348a50",
+      "files": 7,
+      "unpacked": 41946260,
+      "tree_sha256": "b7cf81ccfcdce5a72ab464a30717b456746759eefb7098e7956eab0944020ce4"
+    },
+    "xlam-blind": {
+      "description": "xLAM 零命中组、对照组和扩展盲评输入",
+      "file": "xlam-blind.zip",
+      "bytes": 1844273,
+      "sha256": "ba3c0e329e26f08e124f50f60eaec1ac9d6e56d3446d31555ceee035e52d216f",
+      "files": 19,
+      "unpacked": 11810355,
+      "tree_sha256": "daa4cb00c3a99e4899480da5d49809a315987b007846436c4c7ee4d5787f7fb6"
+    },
+    "spider-blind": {
+      "description": "Spider 零命中组、对照组和扩展盲评输入",
+      "file": "spider-blind.zip",
+      "bytes": 961682,
+      "sha256": "b27c6def53f57bb5e1dded152ab39fd2143678427e6ce678e85407e44593c389",
+      "files": 19,
+      "unpacked": 8304884,
+      "tree_sha256": "2e3494051e183199ae49cad9a5602693baf32f7a052c7f67ebae018016d085b6"
+    }
+  }
+}

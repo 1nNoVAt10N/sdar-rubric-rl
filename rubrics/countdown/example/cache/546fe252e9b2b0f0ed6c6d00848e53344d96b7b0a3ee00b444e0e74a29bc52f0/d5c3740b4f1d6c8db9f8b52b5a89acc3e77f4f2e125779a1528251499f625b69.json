@@ -1,0 +1,37 @@
+{
+  "role": "pointwise",
+  "input_sha256": "8fc2d6ef886c80800788892d7089549f2786ad905c99fd932c3134bbdc5d4dcd",
+  "actual_request_sha256": "8fc2d6ef886c80800788892d7089549f2786ad905c99fd932c3134bbdc5d4dcd",
+  "result_sha256": "125e2621bcb3e1fe4e1e50d1d377e4a4b41e7ecbe4a252a746cc062a71c575a9",
+  "result": {
+    "audit": "Submitted <answer>50-59+68</answer> uses 50, 59, 68 exactly once each with only binary + and -, no equals sign or extra text. Evaluating left-to-right: 50-59 = -9; -9+68 = 59, not the target 41 (off by 18, about 44% of target).",
+    "ratings": {
+      "D01": [
+        1,
+        "@q0001",
+        "50-59+68 evaluates to 59, unrelated to target 41 (off by 18)."
+      ],
+      "D02": [
+        4,
+        "@q0001",
+        "Uses 50, 59, 68 exactly once each; no extraneous numeric literals."
+      ],
+      "D03": [
+        4,
+        "@q0001",
+        "Only binary + and - with no parentheses needed; well-formed."
+      ],
+      "D04": [
+        4,
+        "@q0001",
+        "Exactly one expression inside <answer> tags, no equals sign, result, LaTeX, or extra text."
+      ]
+    }
+  },
+  "model": "deepseek-v4-1-flash-1017",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 1480,
+    "completion_tokens": 209
+  }
+}

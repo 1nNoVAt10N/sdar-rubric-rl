@@ -1,0 +1,42 @@
+{
+  "role": "pointwise",
+  "input_sha256": "bb75a327451543920dddbe267ad844d992882c7370a8a0893af77602ca295eff",
+  "actual_request_sha256": "bb75a327451543920dddbe267ad844d992882c7370a8a0893af77602ca295eff",
+  "result_sha256": "094902f22a9f1bfa6715df29ab5ea12a3da0e845255d90b445ebc71590dbc970",
+  "result": {
+    "audit": "The submission defines sum_of_divisors(n) and loops i from 1 to n-1, adding i when n % i == 0, which correctly computes the sum of proper divisors for positive integers (e.g., n=6 gives 1+2+3=6; n=1 gives 0). However, it does not handle n <= 0: for n=0 the loop range(1,0) is empty and returns 0, and for negative n the loop is empty and returns 0, which is not a meaningful divisor sum. Comments are present but sparse and do not mention edge cases as the task requested. The code is inside a single python fence with no extra prose or demo code.",
+    "ratings": {
+      "D01": [
+        4,
+        "@q0007",
+        "Loop over 1..n-1 with n % i == 0 correctly sums proper divisors for positive n, e.g., 6 -> 6, 12 -> 16."
+      ],
+      "D02": [
+        2,
+        "@q0007",
+        "No guard for n <= 0; range(1, n) is empty for 0 and negatives, silently returning 0 rather than handling the boundary."
+      ],
+      "D03": [
+        4,
+        "@q0002",
+        "Defines the exact required signature sum_of_divisors(n), returns an int, and the whole solution is a single python code fence with no extra prose."
+      ],
+      "D04": [
+        2,
+        "@q0003",
+        "Comments explain the loop and accumulation but are sparse and do not document the important edge cases the task asked for."
+      ],
+      "D05": [
+        3,
+        "@q0007",
+        "Sound O(n) trial-division approach with a single accumulator; correct but not the near-optimal O(sqrt n) divisor-pair method."
+      ]
+    }
+  },
+  "model": "deepseek-v4-1-flash-1017",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 1624,
+    "completion_tokens": 366
+  }
+}

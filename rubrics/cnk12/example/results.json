@@ -1,0 +1,206 @@
+[
+  {
+    "version": "cn_k12_pointwise_r004",
+    "rubric_sha256": "18a8f6e4fe5fb7730ab2a92963827d4c994483e10aaa3c7ec22ae58c11aad906",
+    "score": 1.0,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 4,
+      "D02": 4,
+      "D03": 4,
+      "D04": 4,
+      "D05": 4,
+      "D06": 4
+    },
+    "audit": "The equation 5x-7=28 gives 5x=35 and x=7. The submitted work states 5x=28+7=35, x=35/5=7, and boxes 7. The final boxed value matches the correct value, the derivation is valid, and the requested form (boxed final numerical answer) is satisfied.",
+    "evidence": {
+      "D01": [
+        4,
+        "@q002",
+        "Boxed final answer is 7, which is the correct solution of 5x-7=28."
+      ],
+      "D02": [
+        4,
+        "@q001",
+        "Adds 7 to both sides to get 5x=35, then divides by 5 to get x=7; all steps are valid."
+      ],
+      "D03": [
+        4,
+        "@q001",
+        "Appropriate linear-equation method; no omitted cases or feasibility checks are needed for this one-step linear equation."
+      ],
+      "D04": [
+        4,
+        "@q001",
+        "Correctly interprets the equation and solves for x with no unit or constraint issues."
+      ],
+      "D05": [
+        4,
+        "@q001",
+        "The intermediate 5x=35 and final x=7 follow coherently from the stated work."
+      ],
+      "D06": [
+        4,
+        "@q002",
+        "The final numerical answer is clearly presented in the required boxed form."
+      ]
+    },
+    "segments": {
+      "@q001": "$5x=28+7=35$, so $x=35/5=7$.",
+      "@q002": "$\\boxed{7}$"
+    }
+  },
+  {
+    "version": "cn_k12_pointwise_r004",
+    "rubric_sha256": "18a8f6e4fe5fb7730ab2a92963827d4c994483e10aaa3c7ec22ae58c11aad906",
+    "score": 0.181021897810219,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 0,
+      "D02": 0,
+      "D03": 0,
+      "D04": 1,
+      "D05": 1,
+      "D06": 3
+    },
+    "audit": "The equation is 5x-7=28, so 5x=35 and x=7. The submitted work states x=28/5+7=6, which is arithmetically wrong (28/5+7=63/5, not 6), and the boxed answer is 6 instead of 7. The final answer is wrong, the reasoning contains a significant arithmetic error that determines the result, and the interpretation of the equation is mishandled.",
+    "evidence": {
+      "D01": [
+        0,
+        "@q002",
+        "Boxed answer is 6, but the correct solution is x=7."
+      ],
+      "D02": [
+        0,
+        "@q001",
+        "The step x=28/5+7=6 is arithmetically false and leads directly to the wrong result."
+      ],
+      "D03": [
+        0,
+        "@q001",
+        "The method does not correctly isolate x; the equation is not solved validly."
+      ],
+      "D04": [
+        1,
+        "@q001",
+        "The equation 5x-7=28 is misread/mishandled, producing x=28/5+7 rather than 5x=35."
+      ],
+      "D05": [
+        1,
+        "@q001",
+        "The stated intermediate 28/5+7 does not equal the claimed 6, so the conclusion contradicts the work."
+      ],
+      "D06": [
+        3,
+        "@q002",
+        "A single final answer is clearly boxed as required, though it is incorrect."
+      ]
+    },
+    "segments": {
+      "@q001": "Cancel the constant to get $x=28/5+7=6$.",
+      "@q002": "$\\boxed{6}$"
+    }
+  },
+  {
+    "version": "cn_k12_pointwise_r004",
+    "rubric_sha256": "18a8f6e4fe5fb7730ab2a92963827d4c994483e10aaa3c7ec22ae58c11aad906",
+    "score": 0.5259124087591242,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 3,
+      "D02": 1,
+      "D03": 2,
+      "D04": 3,
+      "D05": 1,
+      "D06": 3
+    },
+    "audit": "The problem asks to solve 5x-7=28. The submitted work states 5x=28-7=21, which is an arithmetic error: adding 7 to both sides should give 5x=35, so x=7. The final boxed answer is 7, which is correct, but the intermediate equation 5x=21 and the division 21/3=7 are inconsistent with the given equation (should be 5x=35, x=35/5=7). The final answer is correct and boxed, but the reasoning contains a significant arithmetic error that happens to yield the correct final value.",
+    "evidence": {
+      "D01": [
+        3,
+        "@q002",
+        "The boxed final answer is 7, which is the correct solution to 5x-7=28."
+      ],
+      "D02": [
+        1,
+        "@q001",
+        "The step 5x=28-7=21 is an arithmetic error (should be 5x=35), and the subsequent division 21/3=7 uses a wrong coefficient; this materially invalidates the derivation even though the final value coincidentally matches."
+      ],
+      "D03": [
+        2,
+        "@q001",
+        "The method of isolating x is appropriate, but the feasibility/arithmetic check is not correctly performed; the equation is solved by an invalid manipulation."
+      ],
+      "D04": [
+        3,
+        "@q001",
+        "The problem is interpreted correctly as solving a linear equation for x; no unit or constraint issues arise."
+      ],
+      "D05": [
+        1,
+        "@q001",
+        "There is a notable inconsistency: from 5x-7=28 the response derives 5x=21, which contradicts the given equation, and then divides by 3 instead of 5."
+      ],
+      "D06": [
+        3,
+        "@q002",
+        "The final answer is clearly presented in the required boxed form, and the single requested part is answered."
+      ]
+    },
+    "segments": {
+      "@q001": "$5x=28-7=21$, so $x=21/3=7$.",
+      "@q002": "$\\boxed{7}$"
+    }
+  },
+  {
+    "version": "cn_k12_pointwise_r004",
+    "rubric_sha256": "18a8f6e4fe5fb7730ab2a92963827d4c994483e10aaa3c7ec22ae58c11aad906",
+    "score": 0.5208029197080293,
+    "scored_weight_coverage": 1.0,
+    "ratings": {
+      "D01": 0,
+      "D02": 1,
+      "D03": 3,
+      "D04": 3,
+      "D05": 3,
+      "D06": 3
+    },
+    "audit": "The equation 5x-7=28 gives 5x=35 and x=7. The submitted work states 5x=28+7=35, then incorrectly computes x=35/5=6; the boxed answer is 6, which is wrong. The derivation is valid up to the final division, where 35/5 should be 7, so the final answer is incorrect due to an arithmetic slip. The method is appropriate and complete for a linear equation, interpretation is correct, and the final answer is clearly boxed, though wrong.",
+    "evidence": {
+      "D01": [
+        0,
+        "@q002",
+        "Boxed final answer is 6, but the correct solution is x=7."
+      ],
+      "D02": [
+        1,
+        "@q001",
+        "The setup 5x=35 is valid, but the final division 35/5=6 is a significant arithmetic error that determines the wrong result."
+      ],
+      "D03": [
+        3,
+        "@q001",
+        "Appropriate linear-equation method; no missing cases or feasibility checks are required."
+      ],
+      "D04": [
+        3,
+        "@q001",
+        "The equation is interpreted correctly and no units or constraints are involved."
+      ],
+      "D05": [
+        3,
+        "@q001",
+        "The final value 6 follows from the response's own stated 35/5=6, so it is internally coherent despite being arithmetically wrong."
+      ],
+      "D06": [
+        3,
+        "@q002",
+        "The final answer is clearly presented in the required boxed form."
+      ]
+    },
+    "segments": {
+      "@q001": "$5x=28+7=35$, so $x=35/5=6$.",
+      "@q002": "$\\boxed{6}$"
+    }
+  }
+]

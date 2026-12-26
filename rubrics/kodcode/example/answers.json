@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Write a function to find the sum of all divisors of a given number, excluding the number itself.\n\nRequired Python signature:\ndef sum_of_divisors(n):",
+    "response_text": "```python\ndef sum_of_divisors(n):\n    # Initialize the sum to 0\n    divisor = 0\n\n    # Iterate from 1 to n-1\n    for i in range(1, n):\n        # If n is divisible by i, add i to the sum\n        if n % i == 0:\n            divisor += i\n\n    # Return the sum of divisors\n    return divisor\n```"
+  },
+  {
+    "request": "Write a function to find the sum of all divisors of a given number, excluding the number itself.\n\nRequired Python signature:\ndef sum_of_divisors(n):",
+    "response_text": "```python\ndef sum_of_divisors(n):\n    # Initialize the sum of divisors\n    sum_divisors = 0\n    # Iterate from 1 to n-1\n    for i in range(1, n):\n        # If i is a divisor of n, add it to the sum\n        if n % i == 0:\n            sum trưởng_divisors += i\n    # Return the sum of divisors\n    return sum_divisors\n```"
+  },
+  {
+    "request": "Write a function to find the sum of all divisors of a given number, excluding the number itself.\n\nRequired Python signature:\ndef sum_of_divisors(n):",
+    "response_text": "```python\ndef sum_of_divisors(n):\n    # Initialize the sum to 0\n    divisor_sum = 0\n    \n    # Iterate over all numbers from 1 to n-1\n    for i in range(1, n):\n        # If i is a divisor of n, add it to the sum\n        if n % i == 0:\n            divisor_sum += i\n    \n    # Return the sum of divisors\n    return divisor_sum\n```\n"
+  }
+]

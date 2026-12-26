@@ -1,0 +1,113 @@
+{
+  "name": "cn_k12_pointwise_r004",
+  "dimensions": [
+    {
+      "id": "D01",
+      "name": "Final Answer Correctness",
+      "definition": "Whether the response's final stated/boxed result(s) match the mathematically correct value(s) for the quantity actually requested, including correct simplification and required form.",
+      "criterion": "3 = all requested final answers are correct and in the required form; 2 = final answer correct in substance but unsimplified or with a minor presentational defect; 1 = final answer partially correct (e.g., one of several parts correct, or correct up to a sign/scale slip); 0 = final answer wrong or missing.",
+      "verification": "First identify each explicitly requested final quantity. Then read the response's actual boxed/final stated value for it and recompute the correct value independently from the problem statement. Do NOT trust the response's audit narrative, praise, or intermediate work; judge only the boxed/final value against your own computation. A correct value that appears in the body but is omitted from the box is NOT scored here—route it to Answer Presentation and Completeness. A sign or scale slip in the final value is scored 1, not 2.",
+      "anchors": [
+        "Final answer is wrong or missing.",
+        "Final answer is partially correct (e.g., one of several parts correct, or correct up to a sign/scale slip).",
+        "Final answer is correct in substance but unsimplified or has a minor presentational defect.",
+        "All requested final answers are correct and in the required form.",
+        "All requested final answers are correct, fully simplified, and in the required form with no defects."
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "Validity of Mathematical Reasoning",
+      "definition": "Whether the algebraic, trigonometric, geometric, calculus, probabilistic, or combinatorial steps used are mathematically valid and free of unjustified leaps, sign/coefficient errors, or false equivalences.",
+      "criterion": "3 = all substantive derivation steps are valid and justified; 2 = mostly valid with one minor non-fatal slip (including a harmless sign/scale slip, false equivalence, or misapplied formula) that does not by itself determine the final answer; 1 = a significant invalid step or unjustified assumption that materially affects the result; 0 = reasoning is fundamentally invalid or absent.",
+      "verification": "Trace the main derivation chain from givens to conclusion. Explicitly classify each defect: a sign/scale slip, false equivalence, or misapplied formula is scored 2 when it is harmless to the final result and 1 when it changes the result. Flag any step that is not a valid implication or equivalence and any unsupported assertion. Do not penalize presentational slips here.",
+      "anchors": [
+        "Reasoning is fundamentally invalid or absent.",
+        "A significant invalid step or unjustified assumption materially affects the result.",
+        "Mostly valid reasoning with one minor non-fatal slip (harmless sign/scale slip, false equivalence, or misapplied formula) that does not by itself determine the final answer.",
+        "All substantive derivation steps are valid and justified.",
+        "All substantive derivation steps are valid, justified, and free of any slips or unjustified leaps."
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Method Appropriateness and Completeness",
+      "definition": "Whether the chosen approach is suitable for the problem and whether all required cases, branches, parts, and feasibility checks are addressed rather than omitted or assumed away.",
+      "criterion": "3 = appropriate method with all required cases/parts/checks covered, including an explicit feasibility/attainability check; 2 = appropriate method but one required case, part, or feasibility check is missing or only asserted; 1 = method is only partly appropriate or several required elements are missing; 0 = inappropriate method or essential cases/parts entirely unaddressed.",
+      "verification": "List the cases, branches, sub-questions, and feasibility/attainability checks the problem requires (e.g., extraneous roots, domain/range, sign of lengths, rounding, both branches, λ≠0). Check whether the response addresses each. A feasibility check that is merely asserted without verification is scored 2, not 3. Also judge whether the overall strategy is a legitimate route to the requested result.",
+      "anchors": [
+        "Inappropriate method, or essential cases/parts entirely unaddressed.",
+        "Method is only partly appropriate, or several required elements are missing.",
+        "Appropriate method but one required case, part, or feasibility check is missing or only asserted.",
+        "Appropriate method with all required cases/parts/checks covered, including an explicit feasibility/attainability check.",
+        "Appropriate method with all required cases, branches, parts, and feasibility checks fully covered and explicitly verified."
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "Problem Interpretation and Constraint Fidelity",
+      "definition": "Whether the response correctly interprets the wording of the problem (e.g., 'rises to' vs 'rises by', units, domain restrictions, geometric configurations) and respects all stated constraints and units throughout.",
+      "criterion": "3 = interpretation and units/constraints are fully correct throughout; 2 = correct interpretation with a minor unit or constraint slip that does not change the main result; 1 = a material misinterpretation or constraint violation affecting the result; 0 = fundamentally misreads the problem or ignores key constraints.",
+      "verification": "State the givens and the requested quantity from the literal problem statement, then compare the response's setup against them. Check which angle, which vector, which quantity, unit conversions, domain/interval restrictions, and geometric or physical interpretations. A material misread (wrong angle, wrong vector, wrong quantity, wrong trig value) is scored 1. A minor unit or constraint slip that does not change the main result is scored 2.",
+      "anchors": [
+        "Fundamentally misreads the problem or ignores key constraints.",
+        "A material misinterpretation or constraint violation affects the result.",
+        "Correct interpretation with a minor unit or constraint slip that does not change the main result.",
+        "Interpretation and units/constraints are fully correct throughout.",
+        "Interpretation, units, and constraints are fully correct throughout with no slips of any kind."
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "Internal Consistency",
+      "definition": "Whether the response's later steps, substitutions, and conclusions follow coherently from its own earlier stated results, without contradictions or arithmetic that disagrees with previously derived quantities.",
+      "criterion": "3 = fully coherent: every substitution and conclusion follows from the response's own prior results; 2 = one minor inconsistency that does not undermine the main conclusion; 1 = a notable inconsistency between stated intermediate results and the final step; 0 = self-contradictory or conclusions unrelated to the work shown.",
+      "verification": "Track the response's own derived quantities and check that each later substitution uses the correct prior result and that the final value follows from the stated intermediates. Flag contradictions, mismatched substitutions, or final values not supported by the preceding work. A final value unsupported by the response's own preceding work is scored 1.",
+      "anchors": [
+        "Response is self-contradictory or conclusions are unrelated to the work shown.",
+        "A notable inconsistency between stated intermediate results and the final step.",
+        "One minor inconsistency that does not undermine the main conclusion.",
+        "Fully coherent: every substitution and conclusion follows from the response's own prior results.",
+        "Fully coherent with every substitution and conclusion following from prior results and no inconsistencies whatsoever."
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "Answer Presentation and Completeness",
+      "definition": "Whether all requested parts are answered and the final results are presented clearly in the required format (e.g., boxed, simplified, with units where required).",
+      "criterion": "3 = all requested parts answered and final results clearly presented in the required form; 2 = all parts answered but presentation has a minor defect (e.g., unsimplified, unboxed, or a correct value stated in the body but omitted from the box); 1 = some requested parts or final results missing or unclear; 0 = final answer(s) not identifiable.",
+      "verification": "Check the problem's explicit output requirements (number of parts, boxed format, simplification, units) and confirm the response satisfies each. A correct value stated in the body but not in the box is a minor defect scored 2, not a missing part scored 1, unless the problem explicitly requires both in the box. Count missing or unclear final results.",
+      "anchors": [
+        "Final answer(s) not identifiable.",
+        "Some requested parts or final results are missing or unclear.",
+        "All parts answered but presentation has a minor defect (e.g., unsimplified, unboxed, or a correct value stated in the body but omitted from the box).",
+        "All requested parts answered and final results clearly presented in the required form.",
+        "All requested parts answered with final results clearly presented in the required form and no presentational defects."
+      ]
+    }
+  ],
+  "weights": {
+    "D01": 0.18394160583941602,
+    "D02": 0.18248175182481752,
+    "D03": 0.16934306569343066,
+    "D04": 0.1532846715328467,
+    "D05": 0.181021897810219,
+    "D06": 0.12992700729927006
+  },
+  "instruction_hash": "9c86ecdb32e75e3743d703f7eef6dc110aeda49651788a5be14cdb09b539ffc4",
+  "budget": 1800,
+  "api": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "deepseek-v4-1-flash-1017",
+    "max_tokens": 32768,
+    "attempts": 4,
+    "concurrency": 8,
+    "timeout": 420,
+    "extra_body": {
+      "reasoning_effort": "none",
+      "metadata": {
+        "call_source": "vibe_code"
+      }
+    }
+  }
+}

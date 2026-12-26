@@ -1,0 +1,17 @@
+{
+  "api": {
+    "base_url": "https://api.mistral.ai/v1",
+    "model": "deepseek-v4-1-flash-1017",
+    "max_tokens": 32768,
+    "attempts": 7,
+    "concurrency": 16,
+    "timeout": 85,
+    "extra_body": {
+      "reasoning_effort": "none",
+      "metadata": {
+        "call_source": "vibe_code"
+      }
+    }
+  },
+  "task_contract": "Use each listed number exactly once, including repetitions. Use only binary +, -, *, / and parentheses. Intermediate fractions or negative results are allowed. The final result must equal the target exactly. Return only one answer. Put only the arithmetic expression inside <answer>...</answer>. No equals sign, appended result, or LaTeX.\n\nExamples for other tasks:\nNumbers: [2, 3, 4]\nTarget: 5\n<answer>2*4-3</answer>\nNumbers: [9, 5, 2]\nTarget: 12\n<answer>9+5-2</answer>\n\nNow solve the following task."
+}

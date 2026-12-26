@@ -1,0 +1,42 @@
+{
+  "role": "pointwise",
+  "input_sha256": "ec070822f9e7ac4f5fb8012b61b01aa9a46a393c753278b5744b5099dc430ec8",
+  "actual_request_sha256": "ec070822f9e7ac4f5fb8012b61b01aa9a46a393c753278b5744b5099dc430ec8",
+  "result_sha256": "ca4c805e63fc1328b536db534e2861f242acbcecffb98a11b8521f15151e88fd",
+  "result": {
+    "audit": "The submission defines sum_of_divisors(n) and loops i from 1 to n-1, adding i when n % i == 0, which correctly sums proper divisors for positive n. However, n=0 causes ZeroDivisionError at line @q0009 (n % i with i=1), and negative n returns 0 without any guard; no edge cases are handled or documented. The code is inside a single python fence with only the function, matching the signature, but comments are generic and do not mention edge cases as requested.",
+    "ratings": {
+      "D01": [
+        4,
+        "@q0009",
+        "For positive n, the loop over 1..n-1 with n % i == 0 correctly sums all proper divisors, e.g. n=6 gives 1+2+3=6."
+      ],
+      "D02": [
+        1,
+        "@q0009",
+        "No guards: n=0 raises ZeroDivisionError on n % i, and negative n silently returns 0; edge cases are ignored."
+      ],
+      "D03": [
+        4,
+        "@q0002",
+        "Single python fence containing only def sum_of_divisors(n) with the required signature and return value; no extra top-level code."
+      ],
+      "D04": [
+        2,
+        "@q0003",
+        "Comments are present but generic and do not explain edge cases as the task requested; structure is readable."
+      ],
+      "D05": [
+        3,
+        "@q0007",
+        "Simple O(n) trial-division loop is sound for the task; a sqrt(n) paired-divisor approach would be more efficient but this is acceptable."
+      ]
+    }
+  },
+  "model": "deepseek-v4-1-flash-1017",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 1635,
+    "completion_tokens": 323
+  }
+}

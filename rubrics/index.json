@@ -1,0 +1,20 @@
+{
+  "cnk12": {
+    "version": "r004",
+    "sha256": "18a8f6e4fe5fb7730ab2a92963827d4c994483e10aaa3c7ec22ae58c11aad906",
+    "dimensions": 6,
+    "rounds": 7
+  },
+  "countdown": {
+    "version": "r001",
+    "sha256": "546fe252e9b2b0f0ed6c6d00848e53344d96b7b0a3ee00b444e0e74a29bc52f0",
+    "dimensions": 4,
+    "rounds": 4
+  },
+  "kodcode": {
+    "version": "r001",
+    "sha256": "dcd653beadd8dcdccb570f2cecb7cef8eaf7d3bfd260825059f7cbc648e00101",
+    "dimensions": 5,
+    "rounds": 4
+  }
+}

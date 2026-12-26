@@ -1,0 +1,14 @@
+[
+  {
+    "request": "Numbers: [59, 68, 50]\nTarget: 41",
+    "response_text": "<answer>59-68+50</answer>"
+  },
+  {
+    "request": "Numbers: [59, 68, 50]\nTarget: 41",
+    "response_text": "<answer>50-59+68</answer>"
+  },
+  {
+    "request": "Numbers: [59, 68, 50]\nTarget: 41",
+    "response_text": "<answer>59-68-50</answer>"
+  }
+]

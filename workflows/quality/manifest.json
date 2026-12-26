@@ -1,0 +1,60 @@
+{
+  "questions": 100,
+  "pairs": 200,
+  "answers": 334,
+  "by_source": {
+    "development": 54,
+    "reserve": 46
+  },
+  "old_pairs": 86,
+  "four_answers": 34,
+  "additional_answers": 7,
+  "digest": "a01bcd325a64ad1ce8aaa5ad1880ed39f9ce7bf9ae3ae8bf7c5d0d7acfa1f4e9",
+  "blind": "07309a76b7326464d2d97cbc496be868c7908f89d820a9a1b67afaa2ada909a0",
+  "notes": "be4695ad0c6783dfd35f046c7c15b4dc93f4adb081635076f11ab34771f49bcd",
+  "audit": {
+    "development": {
+      "questions": 100,
+      "usable": 100,
+      "retained_pairs": 117,
+      "two_original": 47,
+      "with_pair": 70,
+      "usable_for_panel": 69,
+      "reasons": {
+        "keep": 280,
+        "contradicts_tests": 26,
+        "conflicting": 32,
+        "inventory": 11,
+        "unclear": 13
+      }
+    },
+    "reserve": {
+      "questions": 100,
+      "usable": 100,
+      "retained_pairs": 112,
+      "two_original": 48,
+      "with_pair": 66,
+      "usable_for_panel": 60,
+      "reasons": {
+        "keep": 270,
+        "contradicts_tests": 35,
+        "conflicting": 27,
+        "unclear": 16,
+        "inventory": 12
+      }
+    }
+  },
+  "frozen_files": {
+    "quality/PLAN.md": "1b3ee89906e8c4340844b4fc5d3ba87a2bb435c64fbfebd1f84ea0c2f973971e",
+    "quality/exclusions.json": "0f76199a070ab1d33baea036eb3908ac07c68aa81e719f268ddbbe36de51a808",
+    "quality/extra.json": "10a125f0ff5fe44c009956eea3760b7919574a075e74d927dee776e6dae07c0e",
+    "quality/reserve.json": "02524fd5d1bd584e0d2f61f02affdeaeac6e2fec43d6146fa5002166b314a436",
+    "quality/checked.json": "91bb626456b109dadc2b3f0520c335427fc0ebebd5ea2c9a2626b0d1074d6147",
+    "quality/extra_checked.json": "3bc893b3b3822ce2eabb8cac4e7941ec2553e73052215d49526511c01a0a8013",
+    "monitor_audit.py": "55afe91b3568a1ccfd5ca59771dbe424ff610cb53e0fab469231f1df76a7d8d1",
+    "quality_panel.py": "12aded844586d6c2b9450d4033633f19df3efbcae8f36faf7958b85861ffd8b9",
+    "freeze_monitor.py": "36bb4563102de71e4ce5c67fcf4d980e3d1b45b181b6e3ff8d58990a3aee6838",
+    "supplement.py": "ea072a1ddd7ff7df38dc91dd44cf28fd2c830b3f2a368ad2a434cacf2e96451f",
+    "evidence_check.py": "fc85c0779c9a0278cb8ffd13d1e7266e0af876abe51e0bc2e010ab60b325e471"
+  }
+}

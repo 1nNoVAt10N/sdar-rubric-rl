@@ -1,0 +1,48 @@
+# Linux x86_64, Python 3.10. Install PyTorch from the cu128 index first.
+# Install flash-attn separately after installing torch. See docs/TRAINING.md.
+-r prepare.txt
+setuptools==80.9.0
+packaging>=24
+ninja==1.13.0
+torch==2.9.1
+torchvision==0.24.1
+torchaudio==2.9.1
+triton==3.5.1
+sglang==0.5.9
+sgl-kernel==0.3.21
+flashinfer-python==0.6.3
+flashinfer-cubin==0.6.3
+liger-kernel==0.6.2
+transformers==4.57.1
+tokenizers==0.22.2
+accelerate==1.4.0
+peft==0.14.0
+safetensors==0.6.2
+torchdata==0.11.0
+tensordict==0.9.0
+ray[default]==2.51.0
+datasets==4.0.0
+pandas==1.5.3
+scipy==1.15.3
+einops==0.8.1
+codetiming==1.4.0
+wandb==0.22.3
+pynvml==13.0.1
+pylatexenc==2.10
+timeout-decorator==0.5.0
+func-timeout==4.3.5
+dill==0.3.8
+jsonlines==4.0.0
+# Legacy imports in DARE use the Hydra-compatible version. This does not score D01.
+math-verify==0.8.0
+latex2sympy2-extended==1.10.2
+# Imports from the bundled verl reward modules and the original trainer stack.
+mmengine-lite==0.10.7
+appdirs==1.4.4
+wget==3.2
+tempdir==0.7.1
+word2number==1.1
+pydantic==2.12.3
+protobuf==6.33.0
+grpcio==1.78.0
+smg-grpc-proto==0.4.10
